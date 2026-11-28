@@ -1,0 +1,131 @@
+=== FreeBSD Hardware Status Info ===
+
+Running: FreeBSD 15.1-RELEASE releng/15.1-n283562-96841ea08dcf GENERIC
+Hardware: VPCYB15AB
+CPU: AMD E-350 Processor
+------------------------------------
+
+- Graphics
+vgapci0@pci0:0:1:0:	class=0x030000 rev=0x00 hdr=0x00 vendor=0x1002 device=0x9802 subvendor=0x104d subdevice=0x9082
+    vendor     = 'Advanced Micro Devices, Inc. [AMD/ATI]'
+    device     = 'Wrestler [Radeon HD 6310]'
+    class      = display
+    subclass   = VGA
+
+  Category Total Score: 2.0/2.0
+
+--------------------
+
+- Networking
+alc0@pci0:1:0:0:	class=0x020000 rev=0xc0 hdr=0x00 vendor=0x1969 device=0x1063 subvendor=0x104d subdevice=0x9082
+    vendor     = 'Qualcomm Atheros'
+    device     = 'AR8131 Gigabit Ethernet'
+    class      = network
+    subclass   = ethernet
+ath0@pci0:2:0:0:	class=0x028000 rev=0x01 hdr=0x00 vendor=0x168c device=0x002b subvendor=0x105b subdevice=0xe017
+    vendor     = 'Qualcomm Atheros'
+    device     = 'AR9285 Wireless Network Adapter (PCI-Express)'
+    class      = network
+
+  Category Total Score: 2.0/2.0
+
+--------------------
+
+- Audio
+hdac0@pci0:0:1:1:	class=0x040300 rev=0x00 hdr=0x00 vendor=0x1002 device=0x1314 subvendor=0x104d subdevice=0x9082
+    vendor     = 'Advanced Micro Devices, Inc. [AMD/ATI]'
+    device     = 'Wrestler HDMI Audio'
+    class      = multimedia
+    subclass   = HDA
+hdac1@pci0:0:20:2:	class=0x040300 rev=0x40 hdr=0x00 vendor=0x1002 device=0x4383 subvendor=0x104d subdevice=0x9082
+    vendor     = 'Advanced Micro Devices, Inc. [AMD/ATI]'
+    device     = 'SBx00 Azalia (Intel HDA)'
+    class      = multimedia
+    subclass   = HDA
+
+  Category Total Score: 2.0/2.0
+
+--------------------
+
+- Storage
+ahci0@pci0:0:17:0:	class=0x010601 rev=0x40 hdr=0x00 vendor=0x1002 device=0x4391 subvendor=0x104d subdevice=0x9082
+    vendor     = 'Advanced Micro Devices, Inc. [AMD/ATI]'
+    device     = 'SB7x0/SB8x0/SB9x0 SATA Controller [AHCI mode]'
+    class      = mass storage
+    subclass   = SATA
+
+  Category Total Score: 2.0/2.0
+
+--------------------
+
+- USB Ports
+ohci0@pci0:0:18:0:	class=0x0c0310 rev=0x00 hdr=0x00 vendor=0x1002 device=0x4397 subvendor=0x104d subdevice=0x9082
+    vendor     = 'Advanced Micro Devices, Inc. [AMD/ATI]'
+    device     = 'SB7x0/SB8x0/SB9x0 USB OHCI0 Controller'
+    class      = serial bus
+    subclass   = USB
+ehci0@pci0:0:18:2:	class=0x0c0320 rev=0x00 hdr=0x00 vendor=0x1002 device=0x4396 subvendor=0x104d subdevice=0x9082
+    vendor     = 'Advanced Micro Devices, Inc. [AMD/ATI]'
+    device     = 'SB7x0/SB8x0/SB9x0 USB EHCI Controller'
+    class      = serial bus
+    subclass   = USB
+ohci1@pci0:0:19:0:	class=0x0c0310 rev=0x00 hdr=0x00 vendor=0x1002 device=0x4397 subvendor=0x104d subdevice=0x9082
+    vendor     = 'Advanced Micro Devices, Inc. [AMD/ATI]'
+    device     = 'SB7x0/SB8x0/SB9x0 USB OHCI0 Controller'
+    class      = serial bus
+    subclass   = USB
+ehci1@pci0:0:19:2:	class=0x0c0320 rev=0x00 hdr=0x00 vendor=0x1002 device=0x4396 subvendor=0x104d subdevice=0x9082
+    vendor     = 'Advanced Micro Devices, Inc. [AMD/ATI]'
+    device     = 'SB7x0/SB8x0/SB9x0 USB EHCI Controller'
+    class      = serial bus
+    subclass   = USB
+
+  Category Total Score: 2.0/2.0
+
+--------------------
+
+- Bluetooth
+
+ugen2.2: <Foxconn T77H114 BCM2070 [Single-Chip Bluetooth 2.1 + EDR Adapter] Foxconn / Hon Hai> at usbus2, cfg=0 md=HOST spd=FULL (12Mbps) pwr=ON (0mA)
+  bDeviceClass = 0x00e0  <Wireless controller>
+  bDeviceSubClass = 0x0001 
+  iManufacturer = 0x0001  <Broadcom Corp>
+  iProduct = 0x0002  <Broadcom Bluetooth Device>
+  device = 'Foxconn T77H114 BCM2070 [Single-Chip Bluetooth 2.1 + EDR Adapter] Foxconn / Hon Hai'
+
+  Category Total Score: 2.0/2.0
+
+--------------------
+
+=== FreeBSD Detailed Status Info ==
+
+Currently loaded kernel modules:
+acpi_wmi.ko
+cuse.ko
+dmabuf.ko
+drm.ko
+hidmap.ko
+hms.ko
+iic.ko
+intpm.ko
+kernel
+lindebugfs.ko
+linuxkpi_video.ko
+mac_ntpd.ko
+netgraph.ko
+ng_bluetooth.ko
+ng_btsocket.ko
+ng_hci.ko
+ng_l2cap.ko
+ng_socket.ko
+ng_ubt.ko
+nlsysevent.ko
+radeon_PALM_me_bin.ko
+radeon_PALM_pfp_bin.ko
+radeon_SUMO_rlc_bin.ko
+radeon_SUMO_uvd_bin.ko
+radeonkms.ko
+smbus.ko
+ttm.ko
+
+====================================
