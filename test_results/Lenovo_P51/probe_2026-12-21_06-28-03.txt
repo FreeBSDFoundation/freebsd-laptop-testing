@@ -1,6 +1,6 @@
 === FreeBSD Hardware Status Info ===
 
-Running: FreeBSD 15.1-RELEASE-p3 releng/15.1-n283611-88e7371d9dc2 GENERIC
+Running: FreeBSD 15.2-RELEASE releng/15.2-n286809-188a89823921 GENERIC
 Hardware: 20HJS4TA00
 CPU: Intel(R) Core(TM) i7-7700HQ CPU @ 2.80GHz
 ------------------------------------
@@ -66,14 +66,14 @@ xhci0@pci0:0:20:0:	class=0x0c0330 rev=0x31 hdr=0x00 vendor=0x8086 device=0xa12f 
 
 - Bluetooth
 
-ugen0.6: <Bluetooth wireless interface Intel Corp.> at usbus0, cfg=0 md=HOST spd=FULL (12Mbps) pwr=ON (100mA)
+ugen0.5: <Bluetooth wireless interface Intel Corp.> at usbus0, cfg=0 md=HOST spd=FULL (12Mbps) pwr=ON (100mA)
   bDeviceClass = 0x00e0  <Wireless controller>
   bDeviceSubClass = 0x0001 
   iManufacturer = 0x0000  <no string>
   iProduct = 0x0000  <no string>
   device = 'Bluetooth wireless interface Intel Corp.'
 
-  Category Total Score: 0.0/2.0
+  Category Total Score: 2.0/2.0
 
 --------------------
 
@@ -82,12 +82,7 @@ ugen0.6: <Bluetooth wireless interface Intel Corp.> at usbus0, cfg=0 md=HOST spd
 Currently loaded kernel modules:
 acpi_wmi.ko
 fdescfs.ko
-hcons.ko
-hidmap.ko
-hms.ko
-hsctrl.ko
 ichsmb.ko
-if_iwlwifi.ko
 if_iwm.ko
 ig4.ko
 kernel
@@ -99,7 +94,10 @@ linux_common.ko
 mqueuefs.ko
 netgraph.ko
 ng_bluetooth.ko
+ng_btsocket.ko
 ng_hci.ko
+ng_l2cap.ko
+ng_socket.ko
 ng_ubt.ko
 nlsysevent.ko
 nvidia-modeset.ko
